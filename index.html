@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-translate-key="page_title">Teilzeit-Ausbildungsrechner</title>
+
+
+    <script type="module" crossorigin src="/tzr-codecobra/assets/main-DfeLOcoU.js"></script>
+    <link rel="stylesheet" crossorigin href="/tzr-codecobra/assets/index-BXadpQA5.css">
+    <link rel="stylesheet" crossorigin href="/tzr-codecobra/assets/_footer-D003OYvb.css">
+  </head>
+  <body>
+    <div><!doctype html>
+<head></head>
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo-link">
+        <span data-translate-key="header_title"
+          >Teilzeit-Ausbildungs&shy;rechner</span
+        >
+      </a>
+      <div class="nav-buttons">
+        <div class="language-selector">
+          <a href="#" class="nav-btn" id="language-toggle">
+            <img
+              src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Outline'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M12,0A12,12,0,1,0,24,12,12.013,12.013,0,0,0,12,0Zm8.647,7H17.426a19.676,19.676,0,0,0-2.821-4.644A10.031,10.031,0,0,1,20.647,7ZM16.5,12a10.211,10.211,0,0,1-.476,3H7.976A10.211,10.211,0,0,1,7.5,12a10.211,10.211,0,0,1,.476-3h8.048A10.211,10.211,0,0,1,16.5,12ZM8.778,17h6.444A19.614,19.614,0,0,1,12,21.588,19.57,19.57,0,0,1,8.778,17Zm0-10A19.614,19.614,0,0,1,12,2.412,19.57,19.57,0,0,1,15.222,7ZM9.4,2.356A19.676,19.676,0,0,0,6.574,7H3.353A10.031,10.031,0,0,1,9.4,2.356ZM2.461,9H5.9a12.016,12.016,0,0,0-.4,3,12.016,12.016,0,0,0,.4,3H2.461a9.992,9.992,0,0,1,0-6Zm.892,8H6.574A19.676,19.676,0,0,0,9.4,21.644,10.031,10.031,0,0,1,3.353,17Zm11.252,4.644A19.676,19.676,0,0,0,17.426,17h3.221A10.031,10.031,0,0,1,14.605,21.644ZM21.539,15H18.1a12.016,12.016,0,0,0,.4-3,12.016,12.016,0,0,0-.4-3h3.437a9.992,9.992,0,0,1,0,6Z'/%3e%3c/svg%3e"
+              alt=""
+              aria-hidden="true"
+              class="icon nav-icon"
+            />
+            <span data-translate-key="nav_language_button">Deutsch</span>
+          </a>
+          <div class="language-dropdown" id="language-menu">
+            <a href="#" class="language-option"
+              ><img
+                src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='flag-icons-de'%20viewBox='0%200%20640%20480'%3e%3cpath%20fill='%23fc0'%20d='M0%20320h640v160H0z'/%3e%3cpath%20fill='%23000001'%20d='M0%200h640v160H0z'/%3e%3cpath%20fill='red'%20d='M0%20160h640v160H0z'/%3e%3c/svg%3e"
+                alt="Deutsche Flagge"
+              /><span>DE</span></a
+            >
+            <a href="#" class="language-option"
+              ><img
+                src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='flag-icons-gb'%20viewBox='0%200%20640%20480'%3e%3cpath%20fill='%23012169'%20d='M0%200h640v480H0z'/%3e%3cpath%20fill='%23FFF'%20d='m75%200%20244%20181L562%200h78v62L400%20241l240%20178v61h-80L320%20301%2081%20480H0v-60l239-178L0%2064V0z'/%3e%3cpath%20fill='%23C8102E'%20d='m424%20281%20216%20159v40L369%20281zm-184%2020%206%2035L54%20480H0zM640%200v3L391%20191l2-44L590%200zM0%200l239%20176h-60L0%2042z'/%3e%3cpath%20fill='%23FFF'%20d='M241%200v480h160V0zM0%20160v160h640V160z'/%3e%3cpath%20fill='%23C8102E'%20d='M0%20193v96h640v-96zM273%200v480h96V0z'/%3e%3c/svg%3e"
+                alt="Englische Flagge"
+              /><span>EN</span></a
+            >
+            <a href="#" class="language-option"
+              ><img
+                src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='flag-icons-ua'%20viewBox='0%200%20640%20480'%3e%3cg%20fill-rule='evenodd'%20stroke-width='1pt'%3e%3cpath%20fill='gold'%20d='M0%200h640v480H0z'/%3e%3cpath%20fill='%230057b8'%20d='M0%200h640v240H0z'/%3e%3c/g%3e%3c/svg%3e"
+                alt="Ukrainische Flagge"
+              /><span>UA</span></a
+            >
+            <a href="#" class="language-option"
+              ><img
+                src="/tzr-codecobra/assets/arab-xoy2UdTn.svg"
+                alt="Arabische Flagge"
+              /><span>AR</span></a
+            >
+          </div>
+        </div>
+
+        <a href="leichte-sprache.html" class="nav-btn">
+          <img
+            src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M22.922,1.7a2.985,2.985,0,0,0-2.458-.648l-6.18,1.123A3.993,3.993,0,0,0,12,3.461,3.993,3.993,0,0,0,9.716,2.172L3.536,1.049A3,3,0,0,0,0,4V20.834l12,2.183,12-2.183V4A2.992,2.992,0,0,0,22.922,1.7ZM11,20.8,2,19.166V4a1,1,0,0,1,1.179-.983L9.358,4.14A2,2,0,0,1,11,6.108Zm11-1.636L13,20.8V6.108A2,2,0,0,1,14.642,4.14l6.179-1.123A1,1,0,0,1,22,4Z'/%3e%3c/svg%3e"
+            alt=""
+            aria-hidden="true"
+            class="icon nav-icon"
+          />
+          <span data-translate-key="nav_easy_language">Leichte Sprache</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+</div>
+
+    <main>
+      <section id="calculator-section">
+        <div class="container"><!doctype html>
+<header>
+  <h1>Teilzeit-Ausbildungs&shy;rechner</h1>
+  <p>Wie lange dauert deine Ausbildung? Finde es hier sofort heraus.</p>
+</header>
+
+<div class="progress-container">
+  <div class="progress-line-bg"></div>
+  <div class="progress-line-fill" id="progress-line"></div>
+  <div class="step active" data-step="1">
+    <span class="icon-step" aria-hidden="true">
+      <img src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M22.849,7.68l-.869-.68h.021V2h-2v3.451L13.849,.637c-1.088-.852-2.609-.852-3.697,0L1.151,7.68c-.731,.572-1.151,1.434-1.151,2.363v13.957H9V15c0-.551,.448-1,1-1h4c.552,0,1,.449,1,1v9h9V10.043c0-.929-.42-1.791-1.151-2.363Zm-.849,14.32h-5v-7c0-1.654-1.346-3-3-3h-4c-1.654,0-3,1.346-3,3v7H2V10.043c0-.31,.14-.597,.384-.788L11.384,2.212c.363-.284,.869-.284,1.232,0l9,7.043c.244,.191,.384,.478,.384,.788v11.957Z'/%3e%3c/svg%3e" alt="" class="icon" />
+    </span>
+    <p>Start</p>
+  </div>
+  <div class="step" data-step="2">
+    <span class="icon-step" aria-hidden="true">
+      <img src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Outline'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M1,4.75H3.736a3.728,3.728,0,0,0,7.195,0H23a1,1,0,0,0,0-2H10.931a3.728,3.728,0,0,0-7.195,0H1a1,1,0,0,0,0,2ZM7.333,2a1.75,1.75,0,1,1-1.75,1.75A1.752,1.752,0,0,1,7.333,2Z'/%3e%3cpath%20d='M23,11H20.264a3.727,3.727,0,0,0-7.194,0H1a1,1,0,0,0,0,2H13.07a3.727,3.727,0,0,0,7.194,0H23a1,1,0,0,0,0-2Zm-6.333,2.75A1.75,1.75,0,1,1,18.417,12,1.752,1.752,0,0,1,16.667,13.75Z'/%3e%3cpath%20d='M23,19.25H10.931a3.728,3.728,0,0,0-7.195,0H1a1,1,0,0,0,0,2H3.736a3.728,3.728,0,0,0,7.195,0H23a1,1,0,0,0,0-2ZM7.333,22a1.75,1.75,0,1,1,1.75-1.75A1.753,1.753,0,0,1,7.333,22Z'/%3e%3c/svg%3e" alt="" class="icon" />
+    </span>
+    <p>Dauer anpassen</p>
+  </div>
+  <div class="step" data-step="3">
+    <span class="icon-step" aria-hidden="true">
+      <img src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M22.5,21H5.5A2.5,2.5,0,0,1,3,18.5V1.5a1.5,1.5,0,0,0-3,0v17A5.506,5.506,0,0,0,5.5,24h17a1.5,1.5,0,0,0,0-3Z'/%3e%3cpath%20d='M22.5,3.976H19.414a1,1,0,0,0-.707,1.707l.733.732h0L15.853,10a.5.5,0,0,1-.708,0l-.17-.17a3.583,3.583,0,0,0-4.95,0l-4.1,4.1a1.5,1.5,0,1,0,2.121,2.121l4.1-4.1a.5.5,0,0,1,.708,0l.17.17a3.585,3.585,0,0,0,4.95,0l3.586-3.585h0l.732.733A1,1,0,0,0,24,8.562V5.476A1.5,1.5,0,0,0,22.5,3.976Z'/%3e%3c/svg%3e" alt="" class="icon" />
+    </span>
+    <p>Ergebnisse</p>
+  </div>
+</div>
+
+<main class="calculator-form" id="step-1">
+  <h2>1. Basis Daten</h2>
+
+  <div class="input-group">
+    <div class="input-container-nested">
+      <div class="input-prefix">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M17.154,9.123c1.283,0,2.36,.173,3.265,.474-.077-.433-.24-1.164-.241-1.168-.215-.844-.497-1.338-.528-1.392-.138-.234-.365-.403-.63-.466-.098-.023-1.618-.382-3.826-.639v-.447c0-2.361-1.924-4.282-4.288-4.282s-4.287,1.921-4.287,4.282v.448c-2.206,.257-3.728,.615-3.826,.639-.33,.079-.597,.318-.71,.638-.03,.086-.537,1.532-.846,3.722,1.424,.297,4.966,.965,9.27,1.25,1.271-1.998,3.527-3.058,6.649-3.058Zm-7.536-3.638c0-.707,.578-1.282,1.287-1.282s1.288,.575,1.288,1.282v.214c-.42-.016-.851-.025-1.288-.025s-.867,.009-1.287,.025v-.214Z'/%3e%3cpath%20d='M9.659,14.127c-3.934-.301-7.115-.882-8.622-1.192-.024,.42-.037,.855-.037,1.303,0,3.975,1.039,6.909,1.083,7.032,.114,.317,.38,.556,.708,.634,.121,.029,3.013,.712,6.735,.868,0,0,1.669,0,1.802-.002-1.67-1.69-2.021-4.091-2.021-5.809,0-1.043,.119-1.988,.352-2.833Z'/%3e%3cpath%20d='M17.154,11.123c-3.935,0-5.847,1.909-5.847,5.836,0,5.231,3.337,5.836,5.847,5.836,3.934,0,5.846-1.909,5.846-5.836,0-5.231-3.336-5.836-5.846-5.836Zm1.845,7.256c-.196,.252-.724,.637-1.403,.171l-1.108-.867c-.242-.189-.384-.48-.384-.788v-1.993c0-.552,.447-1,1-1s1,.448,1,1v1.506l.725,.567c.435,.34,.512,.969,.171,1.404Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />Übliche Stunden pro Woche (Vollzeit)
+      </div>
+      <input
+        type="number"
+        id="vollzeitstunden"
+        value="40"
+        min="35"
+        max="40"
+        step="0.5"
+      />
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Wie viele Stunden pro Woche wird in Ihrem Unternehmen gearbeitet,
+        wenn man vollzeitbeschäftigt ist?.
+      </div>
+    </div>
+    <div class="validation-popup" id="vollzeitstunden-error">
+      <img
+        src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20fill='%23f39c12'%20d='m14.181.207a1%201%200%200%200%20-1.181.983v2.879a7.954%207.954%200%200%200%20-8.931%208.931h-2.879a1%201%200%200%200%20-.983%201.181%2012%2012%200%201%200%2013.974-13.974zm-2.181%2013.793a1.994%201.994%200%200%201%20-1.723-1h-2.277a1%201%200%200%201%200-2h2.277a2%202%200%200%201%20.723-.723v-3.277a1%201%200%200%201%202%200v3.277a1.994%201.994%200%200%201%20-1%203.723zm-2.028-13.9a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-4.1%201.756a1%201%200%201%201%20-1%201%201%201%200%200%201%20.997-1.002zm-3.093%202.985a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-1.6%204.167a1%201%200%201%201%20-1%201%201%201%200%200%201%20.998-1z'/%3e%3c/svg%3e"
+        alt=""
+        class="icon icon-warning"
+      />
+      <span></span>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <div class="input-container-nested">
+      <div class="input-prefix">
+        <img
+          src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20d='m17%2010a7%207%200%201%200%207%207%207.008%207.008%200%200%200%20-7-7zm2.707%209.707a1%201%200%200%201%20-1.414%200l-2-2a1%201%200%200%201%20-.293-.707v-3a1%201%200%200%201%202%200v2.586l1.707%201.707a1%201%200%200%201%200%201.414zm-11.233-8.707a5.5%205.5%200%201%201%205.5-5.5%205.506%205.506%200%200%201%20-5.5%205.5zm2.882%2013h-10.356a1%201%200%200%201%20-1-1.011%2010.275%2010.275%200%200%201%206.553-9.6%206.685%206.685%200%200%201%202.394-.384%209.087%209.087%200%200%200%20-.424.995%208.853%208.853%200%200%200%20-.523%203%208.983%208.983%200%200%200%203.356%207z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />Gewünschte Stunden pro Woche (Teilzeit)
+      </div>
+      <input
+        type="number"
+        id="wochenstunden"
+        placeholder="20"
+        min="20"
+        max="35"
+        step="0.5"
+      />
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Wie viele Stunden pro Woche möchten Sie während Ihrer
+        Teilzeitausbildung arbeiten?
+      </div>
+    </div>
+    <div class="validation-popup" id="wochenstunden-error">
+      <img
+        src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20fill='%23f39c12'%20d='m14.181.207a1%201%200%200%200%20-1.181.983v2.879a7.954%207.954%200%200%200%20-8.931%208.931h-2.879a1%201%200%200%200%20-.983%201.181%2012%2012%200%201%200%2013.974-13.974zm-2.181%2013.793a1.994%201.994%200%200%201%20-1.723-1h-2.277a1%201%200%200%201%200-2h2.277a2%202%200%200%201%20.723-.723v-3.277a1%201%200%200%201%202%200v3.277a1.994%201.994%200%200%201%20-1%203.723zm-2.028-13.9a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-4.1%201.756a1%201%200%201%201%20-1%201%201%201%200%200%201%20.997-1.002zm-3.093%202.985a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-1.6%204.167a1%201%200%201%201%20-1%201%201%201%200%200%201%20.998-1z'/%3e%3c/svg%3e"
+        alt=""
+        class="icon icon-warning"
+      />
+      <span></span>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <div class="input-container-nested">
+      <div class="input-prefix">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M24,10V24H0V10Zm0-2V5a3,3,0,0,0-3-3H18V0H16V2H8V0H6V2H3A3,3,0,0,0,0,5V8Zm-6,6H16v2h2Zm-5,0H11v2h2ZM8,14H6v2H8Zm10,4H16v2h2Zm-5,0H11v2h2ZM8,18H6v2H8Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />Dauer der Ausbildung in Monate (Vollzeit)
+      </div>
+      <select id="ausbildungsdauer">
+        <option value="24">24</option>
+        <option value="36" selected>36</option>
+        <option value="42">42</option>
+      </select>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Wie viele Monate dauert Ihre Ausbildung insgesamt normalerweise?
+      </div>
+    </div>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20fill='%23f39c12'%20d='m14.181.207a1%201%200%200%200%20-1.181.983v2.879a7.954%207.954%200%200%200%20-8.931%208.931h-2.879a1%201%200%200%200%20-.983%201.181%2012%2012%200%201%200%2013.974-13.974zm-2.181%2013.793a1.994%201.994%200%200%201%20-1.723-1h-2.277a1%201%200%200%201%200-2h2.277a2%202%200%200%201%20.723-.723v-3.277a1%201%200%200%201%202%200v3.277a1.994%201.994%200%200%201%20-1%203.723zm-2.028-13.9a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-4.1%201.756a1%201%200%201%201%20-1%201%201%201%200%200%201%20.997-1.002zm-3.093%202.985a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-1.6%204.167a1%201%200%201%201%20-1%201%201%201%200%200%201%20.998-1z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Wie möchtest du deine Ausbildung absolvieren?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="part-time-start-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label"
+            >Ich beginne <strong>direkt in Teilzeit</strong></span
+          >
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="part-time-start-radio" value="1" />
+          <span class="radio-custom"></span
+          ><span class="radio-label"
+            >Erst Vollzeit, <strong>später Teilzeit</strong></span
+          >
+        </label>
+      </div>
+
+      <div
+        class="card-line-separator hidden"
+        id="vollzeit-monate-separator"
+      ></div>
+
+      <div class="input-container-nested hidden" id="vollzeit-monate-input">
+        <div class="input-prefix">
+          <img
+            src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M24,10V24H0V10Zm0-2V5a3,3,0,0,0-3-3H18V0H16V2H8V0H6V2H3A3,3,0,0,0,0,5V8Zm-6,6H16v2h2Zm-5,0H11v2h2ZM8,14H6v2H8Zm10,4H16v2h2Zm-5,0H11v2h2ZM8,18H6v2H8Z'/%3e%3c/svg%3e"
+            alt=""
+            class="icon icon-inline"
+          />
+          Monate in Vollzeit
+        </div>
+        <input
+          type="number"
+          id="vollzeit-monate"
+          placeholder="6"
+          style="width: 80px"
+          min="1"
+        />
+      </div>
+      <div class="validation-popup" id="vollzeit-monate-error">
+        <img
+          src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20fill='%23f39c12'%20d='m14.181.207a1%201%200%200%200%20-1.181.983v2.879a7.954%207.954%200%200%200%20-8.931%208.931h-2.879a1%201%200%200%200%20-.983%201.181%2012%2012%200%201%200%2013.974-13.974zm-2.181%2013.793a1.994%201.994%200%200%201%20-1.723-1h-2.277a1%201%200%200%201%200-2h2.277a2%202%200%200%201%20.723-.723v-3.277a1%201%200%200%201%202%200v3.277a1.994%201.994%200%200%201%20-1%203.723zm-2.028-13.9a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-4.1%201.756a1%201%200%201%201%20-1%201%201%201%200%200%201%20.997-1.002zm-3.093%202.985a1%201%200%201%201%20-1%201%201%201%200%200%201%201-1zm-1.6%204.167a1%201%200%201%201%20-1%201%201%201%200%200%201%20.998-1z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-warning"
+        />
+        <span></span>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Wie viele Monate in Vollzeit möchten sie zuerst absolvieren bzw.
+        haben Sie bereits hinter sich?
+      </div>
+    </div>
+    <select
+      name="part-time-start"
+      id="part-time-start-select"
+      style="display: none"
+    >
+      <option value="0" selected>Direkt Teilzeit</option>
+      <option value="1">Wechsel später</option>
+    </select>
+  </div>
+
+  <div class="form-buttons">
+    <button class="secondary" disabled>Zurück</button>
+    <button class="primary" id="next-btn-1">Weiter</button>
+  </div>
+</main>
+
+<main class="calculator-form hidden" id="step-2">
+  <h2>2. Prüfe deine mögliche Verkürzung</h2>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%20width='512'%20height='512'%3e%3cpath%20d='M2,13V12A3,3,0,0,1,5,9h6V6.816A3,3,0,0,1,9,4C9,2.534,10.813.946,11.369.494L12-.019l.631.513C13.187.946,15,2.534,15,4a3,3,0,0,1-2,2.816V9h6a3,3,0,0,1,3,3v1c0,.343-.682,1-1.75,1-1.089,0-1.75-.694-1.75-1h-2c0,.343-.682,1-1.75,1C13.661,14,13,13.306,13,13H11c0,.343-.682,1-1.75,1-1.089,0-1.75-.694-1.75-1h-2c0,.343-.682,1-1.75,1C2.661,14,2,13.306,2,13ZM0,22v2H24V22Zm22-6.375A4.359,4.359,0,0,1,20.25,16a4.194,4.194,0,0,1-2.75-1,4.309,4.309,0,0,1-5.5.015A4.309,4.309,0,0,1,6.5,15a4.194,4.194,0,0,1-2.75,1A4.359,4.359,0,0,1,2,15.625V20H22Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Bist du älter als 21?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="age-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="age-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Eine Verkürzung ist möglich, wenn Sie zu Beginn der Ausbildung über
+        21 Jahre alt sind.
+      </div>
+    </div>
+    <select name="age" id="age-select" style="display: none">
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20d='m24%209v2h-6l-5-5h8a3%203%200%200%201%203%203zm-24%200v2h6l5-5h-8a3%203%200%200%200%20-3%203zm17-6.5-4-2.5h-2v6h2v-1zm.172%2010.5h6.828v11h-9v-4a3%203%200%200%200%20-6%200v4h-9v-11h6.828l5.172-5zm-11.172%207h-3v2h3zm0-4h-3v2h3zm8-3a2%202%200%201%200%20-2%202%202%202%200%200%200%202-2zm4%205h3v-2h-3zm0%204h3v-2h-3zm-6-3a1%201%200%200%200%20-1%201v4h2v-4a1%201%200%200%200%20-1-1z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Was ist dein höchster Schulabschluss?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="school-finish-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Keinen der genannten</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="school-finish-radio" value="0" />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Hauptschulabschluss</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="school-finish-radio" value="6" />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Mittlere Reife</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="school-finish-radio" value="12" />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Fachhochschulreife / Abitur</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Höhere Abschlüsse können eine Verkürzung ermöglichen – wähle deinen
+        höchsten Abschluss.
+      </div>
+    </div>
+    <select id="school-finish" style="display: none">
+      <option value="0" selected>Keiner/Hauptschule</option>
+      <option value="6">Mittlere Reife</option>
+      <option value="12">Abitur/Fachhochschulreife</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='m12,18v-1.5c0-1.379,1.121-2.5,2.5-2.5h.5v-.5c0-.827.673-1.5,1.5-1.5h3c.827,0,1.5.673,1.5,1.5v.5h.5c1.379,0,2.5,1.121,2.5,2.5v1.5h-12Zm7,2v1h-2v-1h-5v4h12v-4h-5Zm-9,4H0V3C0,1.346,1.346,0,3,0h10c1.654,0,3,1.346,3,3v7.038c-1.242.179-2.276,1.009-2.739,2.136-1.881.539-3.261,2.274-3.261,4.326v7.5Zm-1-17h3v-2h-3v2Zm0,4h3v-2h-3v2Zm-2,6h-3v2h3v-2Zm0-4h-3v2h3v-2Zm0-4h-3v2h3v-2Zm0-4h-3v2h3v-2Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>
+          Hast du schon erste relevante Berufserfahrungen gesammelt (z. B. in
+          einem Praktikum)?
+        </h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="experience-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="experience-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Praktische Erfahrungen, z. B. aus Praktika, können auf die
+        Ausbildungszeit angerechnet werden.
+      </div>
+    </div>
+    <select name="experience" id="experience-select" style="display: none">
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='m15.595,10.646l-5.358-5.357c.765-3.037,3.506-5.289,6.781-5.289,1.017,0,1.981.222,2.853.612l-3.12,3.12c-.976.976-.976,2.559,0,3.536.976.976,2.559.976,3.536,0l3.12-3.12c.39.872.612,1.836.612,2.853,0,2.704-1.548,5.026-3.793,6.19l-3.581-3.592-1.048,1.048ZM.863,18.986c-1.151,1.151-1.151,3.017,0,4.168,1.151,1.151,3.017,1.151,4.168,0l6.586-6.586-4.169-4.168L.863,18.986Zm15.78-6.56l-1.048,1.048-7.596-7.596v-2.85L2.749,0,0,2.749l3.027,5.251h2.851l7.596,7.596-.994.994,6.548,6.548c1.15,1.15,3.013,1.15,4.163,0s1.005-2.868,0-4.163l-6.548-6.548Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Hast du bereits eine Ausbildung abgeschlossen?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="apprenticeship-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="apprenticeship-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Eine passende, abgeschlossene Ausbildung kann die Dauer deutlich
+        reduzieren.
+      </div>
+    </div>
+    <select
+      name="apprenticeship"
+      id="apprenticeship-select"
+      style="display: none"
+    >
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3csvg%20id='Layer_1'%20height='512'%20viewBox='0%200%2024%2024'%20width='512'%20xmlns='http://www.w3.org/2000/svg'%20data-name='Layer%201'%3e%3cpath%20d='m24%208.48v11.52a1%201%200%200%201%20-2%200v-8.248l-7.4%203.536a5%205%200%200%201%20-2.577.694%205.272%205.272%200%200%201%20-2.7-.739l-7.38-3.513a3.691%203.691%200%200%201%20-.084-6.455c.027-.016.056-.031.084-.045l7.457-3.558a5.226%205.226%200%200%201%205.282.045l7.375%203.513a3.767%203.767%200%200%201%201.943%203.25zm-11.978%209.5a7.26%207.26%200%200%201%20-3.645-.972l-4.377-2.089v2.7a5.007%205.007%200%200%200%203.519%204.778%2015.557%2015.557%200%200%200%204.481.603%2015.557%2015.557%200%200%200%204.481-.607%205.007%205.007%200%200%200%203.519-4.778v-2.691l-4.459%202.13a6.983%206.983%200%200%201%20-3.519.928z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>
+          Hast du im Studium Kurse belegt, die für die Ausbildung relevant sind?
+        </h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="study-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="study-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Beispiel: Informatik-Kurse, wie z. B. Programmierung oder
+        Webentwicklung können für die Fachinformatiker-Ausbildung anerkannt
+        werden.
+      </div>
+    </div>
+    <select name="study" id="study-select" style="display: none">
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='m9.5,6.5c0-1.381,1.119-2.5,2.5-2.5s2.5,1.119,2.5,2.5-1.119,2.5-2.5,2.5-2.5-1.119-2.5-2.5Zm6.5,6.5v3c0,.883-.391,1.67-1,2.22v4.742c0,.553-.448,1-1,1s-1-.447-1-1v-3.962h-2v3.962c0,.553-.448,1-1,1s-1-.447-1-1v-4.742c-.609-.549-1-1.337-1-2.22v-3c0-1.654,1.346-3,3-3h2c1.654,0,3,1.346,3,3Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Hast du Kinder, um die du dich kümmerst?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="child-care-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="child-care-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Elternschaft oder die Betreuung von Kindern kann die Ausbildung unter
+        Umständen verkürzen.
+      </div>
+    </div>
+    <select name="child-care" id="child-care-select" style="display: none">
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="input-group radio-card-group">
+    <div class="radio-card-container">
+      <div class="radio-card-header">
+        <img
+          src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M10,2.5c0-1.381,1.119-2.5,2.5-2.5s2.5,1.119,2.5,2.5-1.119,2.5-2.5,2.5-2.5-1.119-2.5-2.5Zm10,11.5v9c0,.552-.448,1-1,1s-1-.448-1-1V14.599c-1.368-.779-2.816-1.941-4.017-3.196-.063,1.363-.041,3.026-.015,4.879l.021,1.681c.032,1.251-.806,2.451-1.988,2.851v2.187c0,.552-.448,1-1,1s-1-.448-1-1v-2h-2v2c0,.552-.448,1-1,1s-1-.448-1-1v-2.188c-1.214-.409-2.054-1.659-1.981-2.944,.307-7.653,2.608-11.868,6.481-11.868,1.731-.108,2.957,1.407,3.808,2.709,1.264,1.707,3.377,3.515,5.14,4.396,.339,.169,.553,.516,.553,.895Z'/%3e%3c/svg%3e"
+          alt=""
+          class="icon icon-inline"
+        />
+        <h4>Pflegst du Angehörige (z. B. deine Großeltern)?</h4>
+      </div>
+      <div class="radio-card-body">
+        <label class="radio-card-option">
+          <input type="radio" name="family-care-radio" value="0" checked />
+          <span class="radio-custom"></span
+          ><span class="radio-label">Nein</span>
+        </label>
+        <label class="radio-card-option">
+          <input type="radio" name="family-care-radio" value="12" />
+          <span class="radio-custom"></span><span class="radio-label">Ja</span>
+        </label>
+      </div>
+    </div>
+    <div class="info-icon-wrapper">
+      <img
+        src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%3e%3ccircle%20cx='12'%20cy='12'%20r='12'%20/%3e%3cg%20fill='%23FFFFFF'%3e%3ccircle%20cx='12'%20cy='6'%20r='1.5'%20/%3e%3cpath%20d='M10,9%20h4%20v2%20h-1%20v5%20h1%20v2%20h-4%20v-2%20h1%20v-5%20h-1%20Z'%20/%3e%3c/g%3e%3c/svg%3e"
+        alt=""
+        class="icon info-icon"
+      />
+      <div class="info-box">
+        💬 Als Angehörige gelten Personen, die auf Pflege oder Unterstützung
+        angewiesen sind, z. B. ältere Menschen, Menschen mit Behinderung oder
+        sonst hilfsbedürftige Personen.
+      </div>
+    </div>
+    <select name="family-care" id="family-care-select" style="display: none">
+      <option value="0" selected>Nein</option>
+      <option value="12">Ja</option>
+    </select>
+  </div>
+
+  <div class="form-buttons">
+    <button class="secondary" type="button" id="back-btn-2">Zurück</button>
+    <button class="primary" id="next-btn-2">Weiter</button>
+  </div>
+</main>
+
+<main class="calculator-form hidden" id="step-3">
+  <h2>3. Ergebnisse</h2>
+  <div class="results-container">
+    <div class="result-card served-time-card" style="display: none">
+      <div class="result-card-left">
+        <span class="result-card-title">geplante<br />Vollzeit-Phase</span>
+        <span class="result-card-number" id="served-card-value">--</span>
+        <span class="result-card-unit">Monate</span>
+      </div>
+      <div class="result-card-right">
+        <p class="result-card-header-info">
+          <strong>Vollzeit am Anfang deiner Ausbildung</strong>
+        </p>
+        <hr class="card-divider" />
+        <div id="detailed-served-time-card">
+          <p>
+            Diese Monate planst du am Anfang in Vollzeit, bevor du in Teilzeit
+            wechselst.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-card">
+      <div class="result-card-left">
+        <span class="result-card-title">Gesamte<br />Verkürzung</span>
+        <span class="result-card-number" id="shortening-card-value">--</span>
+        <span class="result-card-unit">Monate</span>
+      </div>
+      <div class="result-card-right">
+        <p class="result-card-header-info">
+          Reguläre Dauer (Vollzeit):
+          <strong id="original-duration-header">-- Monate</strong>
+        </p>
+        <hr class="card-divider" />
+        <div id="detailed-shortenings-card">
+          <p>Hier werden die Gründe für die Verkürzung aufgelistet.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-card new-full-time-card" style="display: none">
+      <div class="result-card-left">
+        <span class="result-card-title"
+          >Verbleibende<br />Dauer (Vollzeit)</span
+        >
+        <span class="result-card-number" id="new-full-time-card-value">--</span>
+        <span class="result-card-unit">Monate</span>
+      </div>
+      <div class="result-card-right">
+        <p class="result-card-header-info">
+          <strong>Restliche Dauer in Vollzeit</strong>
+        </p>
+        <hr class="card-divider" />
+        <div id="detailed-new-full-time-card">
+          <p>
+            Dies ist die verbleibende Restdauer in Vollzeit (nach Anrechnung und
+            Abzug der geleisteten Zeit).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-card part-time-card">
+      <div class="result-card-left">
+        <span class="result-card-title">Verlängerung durch Teilzeit</span>
+        <span class="result-card-number" id="extension-card-value">--</span>
+        <span class="result-card-unit">Monate</span>
+      </div>
+      <div class="result-card-right">
+        <p class="result-card-header-info">
+          <strong>Anpassung der Restlaufzeit</strong>
+        </p>
+        <hr class="card-divider" />
+        <div id="detailed-part-time-card">
+          <p>Hier steht die Erklärung zur Teilzeit-Anpassung.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-result-box">
+      <span class="result-label">Gesamtausbildungsdauer ab Beginn</span>
+      <span class="result-value" id="final-duration-result">-- Monate</span>
+    </div>
+  </div>
+
+  <p class="disclaimer">
+    <strong>Bitte beachten Sie:</strong> Die Ergebnisse dieses Rechners sind
+    unverbindlich und dienen lediglich als Orientierung. Ein Rechtsanspruch kann
+    daraus nicht abgeleitet werden.<br /><br />
+    Auch bei der Kombination mehrerer Gründe darf die gesetzliche
+    Mindestausbildungsdauer nicht unterschritten werden. Eine detaillierte
+    Erklärung zur Berechnung finden Sie auf unserer Seite
+    <a href="how-it-works.html">„So funktioniert's“</a>.<br />
+  </p>
+
+  <div class="form-buttons">
+    <button class="secondary" id="back-btn-3">Zurück</button>
+    <button class="primary pdf-btn">
+      <img src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20id='Layer_1'%20data-name='Layer%201'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='m15.595,10.646l-5.358-5.357c.765-3.037,3.506-5.289,6.781-5.289,1.017,0,1.981.222,2.853.612l-3.12,3.12c-.976.976-.976,2.559,0,3.536.976.976,2.559.976,3.536,0l3.12-3.12c.39.872.612,1.836.612,2.853,0,2.704-1.548,5.026-3.793,6.19l-3.581-3.592-1.048,1.048ZM.863,18.986c-1.151,1.151-1.151,3.017,0,4.168,1.151,1.151,3.017,1.151,4.168,0l6.586-6.586-4.169-4.168L.863,18.986Zm15.78-6.56l-1.048,1.048-7.596-7.596v-2.85L2.749,0,0,2.749l3.027,5.251h2.851l7.596,7.596-.994.994,6.548,6.548c1.15,1.15,3.013,1.15,4.163,0s1.005-2.868,0-4.163l-6.548-6.548Z'/%3e%3c/svg%3e" alt="" class="icon icon-inline" />
+      Als PDF ausdrucken
+    </button>
+  </div>
+</main>
+
+<style>
+  .hidden {
+    display: none !important;
+  }
+</style>
+</div>
+      </section>
+    </main>
+
+    <div><!doctype html>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4 data-translate-key="footer_nav_title">Navigation</h4>
+        <ul>
+          <li>
+            <a
+              href="/index.html#calculator-section"
+              data-translate-key="footer_nav_calculator"
+              >Rechner</a
+            >
+          </li>
+
+          <li>
+            <a href="/index.html#faq" data-translate-key="footer_nav_calculator"
+              >FAQ (Häufig gestellte Fragen)</a
+            >
+          </li>
+
+          <li>
+            <a
+              href="leichte-sprache.html"
+              data-translate-key="footer_nav_easy_language"
+            >
+              Leichte Sprache
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="how-it-works.html"
+              data-translate-key="footer_nav_how_it_works"
+            >
+              So funktioniert’s
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 data-translate-key="footer_legal_title">Rechtliches</h4>
+        <ul>
+          <li>
+            <a href="impressum.html" data-translate-key="footer_legal_imprint"
+              >Impressum</a
+            >
+          </li>
+          <li>
+            <a href="datenschutz.html" data-translate-key="footer_legal_privacy"
+              >Datenschutz</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4 data-translate-key="header_title">Teilzeit-Ausbildungsrechner</h4>
+        <p data-translate-key="footer_about_text">
+          Ein Service zur einfachen Berechnung der Ausbildungsdauer in Teilzeit.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-disclaimer" data-translate-key="footer_disclaimer">
+        Hinweis: Die Ergebnisse dieses Rechners sind unverbindlich und dienen
+        lediglich der Orientierung.
+      </p>
+      <p>
+        &copy; 2025
+        <span data-translate-key="footer_copyright">
+          Team CodeCobra. Alle Rechte vorbehalten.
+        </span>
+      </p>
+      <p
+        class="footer-project-credit"
+        data-translate-key="footer_project_credit"
+      >
+        Ein Laborprojekt im Rahmen des SEB-Studiengangs
+      </p>
+    </div>
+  </div>
+</footer>
+</div>
+
+  </body>
+</html>
